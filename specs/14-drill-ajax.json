@@ -1,0 +1,346 @@
+{
+ "slug": "drill-ajax",
+ "format": "short",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+4%",
+ "accent": "#00E676",
+ "scenes": [
+  {
+   "narration": "The Ajax triangle passing drill.",
+   "card": "AJAX TRIANGLE PASSING DRILL",
+   "hold": 0.25
+  },
+  {
+   "narration": "Three cones, one triangle, and two players up top.",
+   "view": [
+    0.1,
+    0.14,
+    0.9,
+    0.94
+   ],
+   "state": {
+    "players": {
+     "A1": [
+      0.5,
+      0.82
+     ],
+     "A2": [
+      0.28,
+      0.52
+     ],
+     "A3": [
+      0.72,
+      0.52
+     ],
+     "A4": [
+      0.5,
+      0.3
+     ],
+     "A5": [
+      0.2,
+      0.22
+     ],
+     "A6": [
+      0.8,
+      0.22
+     ]
+    },
+    "ball": [
+     0.5,
+     0.82
+    ]
+   }
+  },
+  {
+   "narration": "Play round the corner, and rotate into the space.",
+   "view": [
+    0.1,
+    0.14,
+    0.9,
+    0.94
+   ],
+   "state": {
+    "players": {
+     "A1": [
+      0.28,
+      0.52
+     ],
+     "A2": [
+      0.5,
+      0.82
+     ],
+     "A3": [
+      0.72,
+      0.52
+     ],
+     "A4": [
+      0.5,
+      0.3
+     ],
+     "A5": [
+      0.2,
+      0.22
+     ],
+     "A6": [
+      0.8,
+      0.22
+     ]
+    },
+    "ball": [
+     0.72,
+     0.52
+    ],
+    "arrows": [
+     {
+      "id": "a1",
+      "p0": [
+       0.5,
+       0.82
+      ],
+      "p1": [
+       0.72,
+       0.52
+      ],
+      "curve": 0.25,
+      "team": "A"
+     },
+     {
+      "id": "a2",
+      "p0": [
+       0.5,
+       0.8
+      ],
+      "p1": [
+       0.3,
+       0.54
+      ],
+      "curve": 0.15,
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "The pass goes to the third man, not back where it came from.",
+   "view": [
+    0.1,
+    0.14,
+    0.9,
+    0.94
+   ],
+   "state": {
+    "players": {
+     "A1": [
+      0.28,
+      0.52
+     ],
+     "A2": [
+      0.5,
+      0.82
+     ],
+     "A3": [
+      0.5,
+      0.3
+     ],
+     "A4": [
+      0.5,
+      0.3
+     ],
+     "A5": [
+      0.2,
+      0.22
+     ],
+     "A6": [
+      0.8,
+      0.22
+     ]
+    },
+    "ball": [
+     0.5,
+     0.3
+    ],
+    "arrows": [
+     {
+      "id": "a3",
+      "p0": [
+       0.72,
+       0.52
+      ],
+      "p1": [
+       0.5,
+       0.3
+      ],
+      "curve": -0.2,
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Second version: one touch round the corner.",
+   "view": [
+    0.1,
+    0.14,
+    0.9,
+    0.94
+   ],
+   "state": {
+    "players": {
+     "A1": [
+      0.28,
+      0.52
+     ],
+     "A2": [
+      0.5,
+      0.82
+     ],
+     "A3": [
+      0.5,
+      0.3
+     ],
+     "A4": [
+      0.5,
+      0.3
+     ],
+     "A5": [
+      0.2,
+      0.22
+     ],
+     "A6": [
+      0.8,
+      0.22
+     ]
+    },
+    "ball": [
+     0.28,
+     0.52
+    ],
+    "arrows": [
+     {
+      "id": "a4",
+      "p0": [
+       0.28,
+       0.52
+      ],
+      "p1": [
+       0.5,
+       0.3
+      ],
+      "curve": 0.2,
+      "team": "A"
+     },
+     {
+      "id": "a5",
+      "p0": [
+       0.5,
+       0.32
+      ],
+      "p1": [
+       0.72,
+       0.52
+      ],
+      "curve": -0.2,
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Keep it under two touches, or it stops being a drill.",
+   "view": [
+    0.1,
+    0.14,
+    0.9,
+    0.94
+   ],
+   "chip": "ONE DRILL A DAY",
+   "state": {
+    "players": {
+     "A1": [
+      0.28,
+      0.52
+     ],
+     "A2": [
+      0.5,
+      0.82
+     ],
+     "A3": [
+      0.5,
+      0.3
+     ],
+     "A4": [
+      0.5,
+      0.3
+     ],
+     "A5": [
+      0.2,
+      0.22
+     ],
+     "A6": [
+      0.8,
+      0.22
+     ]
+    },
+    "ball": [
+     0.28,
+     0.52
+    ],
+    "zones": [
+     {
+      "id": "z1",
+      "rect": [
+       0.2,
+       0.44,
+       0.8,
+       0.6
+      ],
+      "team": "N",
+      "label": "TWO TOUCHES MAX"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Want a drill broken down? Name it below.",
+   "view": [
+    0.06,
+    0.1,
+    0.94,
+    0.98
+   ],
+   "chip": "ONE DRILL A DAY",
+   "state": {
+    "players": {
+     "A1": [
+      0.5,
+      0.82
+     ],
+     "A2": [
+      0.28,
+      0.52
+     ],
+     "A3": [
+      0.72,
+      0.52
+     ],
+     "A4": [
+      0.5,
+      0.3
+     ],
+     "A5": [
+      0.2,
+      0.22
+     ],
+     "A6": [
+      0.8,
+      0.22
+     ]
+    },
+    "ball": [
+     0.5,
+     0.82
+    ]
+   }
+  }
+ ]
+}

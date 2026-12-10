@@ -1,0 +1,283 @@
+{
+ "slug": "drill-overlap",
+ "format": "short",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+4%",
+ "accent": "#00E676",
+ "scenes": [
+  {
+   "narration": "The overlap passing drill.",
+   "card": "OVERLAP PASSING DRILL",
+   "hold": 0.25
+  },
+  {
+   "narration": "Four cones: pass, run, and a finish.",
+   "view": [
+    0.1,
+    0.14,
+    0.8,
+    0.86
+   ],
+   "state": {
+    "players": {
+     "A1": [
+      0.3,
+      0.72
+     ],
+     "A2": [
+      0.46,
+      0.5
+     ],
+     "A3": [
+      0.26,
+      0.26
+     ],
+     "A4": [
+      0.54,
+      0.3
+     ]
+    },
+    "ball": [
+     0.3,
+     0.72
+    ]
+   }
+  },
+  {
+   "narration": "Play into the wide player, then run outside him.",
+   "view": [
+    0.1,
+    0.14,
+    0.8,
+    0.86
+   ],
+   "state": {
+    "players": {
+     "A1": [
+      0.46,
+      0.6
+     ],
+     "A2": [
+      0.46,
+      0.5
+     ],
+     "A3": [
+      0.26,
+      0.26
+     ],
+     "A4": [
+      0.54,
+      0.3
+     ]
+    },
+    "ball": [
+     0.46,
+     0.5
+    ],
+    "arrows": [
+     {
+      "id": "o1",
+      "p0": [
+       0.3,
+       0.72
+      ],
+      "p1": [
+       0.46,
+       0.5
+      ],
+      "curve": 0.2,
+      "team": "A"
+     },
+     {
+      "id": "o2",
+      "p0": [
+       0.3,
+       0.7
+      ],
+      "p1": [
+       0.2,
+       0.44
+      ],
+      "curve": -0.25,
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "He lays it off, and the overlap arrives.",
+   "view": [
+    0.1,
+    0.14,
+    0.8,
+    0.86
+   ],
+   "state": {
+    "players": {
+     "A1": [
+      0.2,
+      0.4
+     ],
+     "A2": [
+      0.44,
+      0.48
+     ],
+     "A3": [
+      0.26,
+      0.26
+     ],
+     "A4": [
+      0.54,
+      0.3
+     ]
+    },
+    "ball": [
+     0.2,
+     0.4
+    ],
+    "arrows": [
+     {
+      "id": "o3",
+      "p0": [
+       0.46,
+       0.5
+      ],
+      "p1": [
+       0.21,
+       0.41
+      ],
+      "curve": 0.25,
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Second version: he takes it himself, inside.",
+   "view": [
+    0.1,
+    0.14,
+    0.8,
+    0.86
+   ],
+   "state": {
+    "players": {
+     "A1": [
+      0.2,
+      0.4
+     ],
+     "A2": [
+      0.44,
+      0.48
+     ],
+     "A3": [
+      0.26,
+      0.26
+     ],
+     "A4": [
+      0.54,
+      0.3
+     ]
+    },
+    "ball": [
+     0.46,
+     0.5
+    ],
+    "arrows": [
+     {
+      "id": "o4",
+      "p0": [
+       0.46,
+       0.5
+      ],
+      "p1": [
+       0.54,
+       0.3
+      ],
+      "curve": -0.2,
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Coaching point: run at the defender, not at the cone.",
+   "view": [
+    0.1,
+    0.14,
+    0.8,
+    0.86
+   ],
+   "chip": "ONE DRILL A DAY",
+   "state": {
+    "players": {
+     "A1": [
+      0.2,
+      0.4
+     ],
+     "A2": [
+      0.44,
+      0.48
+     ],
+     "A3": [
+      0.26,
+      0.26
+     ],
+     "A4": [
+      0.54,
+      0.3
+     ]
+    },
+    "ball": [
+     0.2,
+     0.4
+    ],
+    "labels": [
+     {
+      "id": "l1",
+      "text": "RUN AT HIM",
+      "at": [
+       0.4,
+       0.62
+      ],
+      "team": "N"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Want a drill broken down? Name it below.",
+   "view": [
+    0.06,
+    0.1,
+    0.86,
+    0.9
+   ],
+   "chip": "ONE DRILL A DAY",
+   "state": {
+    "players": {
+     "A1": [
+      0.3,
+      0.72
+     ],
+     "A2": [
+      0.46,
+      0.5
+     ],
+     "A3": [
+      0.26,
+      0.26
+     ],
+     "A4": [
+      0.54,
+      0.3
+     ]
+    },
+    "ball": [
+     0.3,
+     0.72
+    ]
+   }
+  }
+ ]
+}
